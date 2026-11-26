@@ -1,0 +1,16 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: task
+  profiles:
+    default: "dev"
+
+logging:
+  level:
+    root: error
+    web: debug
+    '[io.github.danilotomassoni.task]': trace
+
+  pattern:
+    console: "%clr(%d{yyyy-MM-dd HH:mm:ss}){faint} %clr(%.-3level) %clr(%msg){%level}\n" 
